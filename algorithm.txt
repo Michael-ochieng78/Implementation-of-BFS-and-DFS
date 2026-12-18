@@ -1,0 +1,14 @@
+ALGORITHM: BREADTH FIRST SEARCH (BFS)
+
+1. START
+2. Select the starting vertex.
+3. Mark the starting vertex as VISITED.
+4. Insert the starting vertex into the QUEUE.
+5. WHILE the queue is not empty:
+   a. Remove the front vertex from the queue.
+   b. Display the vertex.
+   c. Check all adjacent vertices.
+   d. If an adjacent vertex is not visited:
+      - Mark it as visited.
+      - Insert it into the queue.
+6. STOP
