@@ -1,0 +1,10 @@
+ALGORITHM: DEPTH FIRST SEARCH (DFS)
+
+1. START
+2. Select the starting vertex.
+3. Mark the vertex as VISITED.
+4. Display the vertex.
+5. Explore an unvisited adjacent vertex recursively.
+6. Repeat until no unvisited adjacent vertices remain.
+7. Backtrack to explore other unvisited vertices.
+8. STOP
